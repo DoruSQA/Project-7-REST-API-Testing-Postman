@@ -1,3 +1,4 @@
+<a id="top"></a>
 # 🛒 Project 7 — E-commerce REST API Testing with Postman
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES2022%2B-yellow)
@@ -218,3 +219,5 @@ The test suite covers both **CRUD operations** and a broad range of functional v
 The main focus of this project was to demonstrate my practical approach to REST API automation with Postman, 
 combining maintainable API tests, backend validation, and end-to-end application workflows as part of my QA Automation portfolio.
 
+**Author:** [DoruSQA](https://github.com/DoruSQA) | [LinkedIn](https://www.linkedin.com/in/sava-doru/)
+<p align="right"><a href="#top">Back to Top</a></p>
