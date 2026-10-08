@@ -13,7 +13,7 @@ A comprehensive **REST API testing project built with Postman** for an e-commerc
 
 ---
 
-## 📑 Table of Contents
+## Table of Contents
 
 - [Overview](#-overview)
 - [Features](#-features)
@@ -26,7 +26,7 @@ A comprehensive **REST API testing project built with Postman** for an e-commerc
 
 ---
 
-## 📄 Overview
+## 📖 Overview
 
 **ShiftLeft-REST-API** is a Postman-based API automation project focused on testing an e-commerce REST API.
 
@@ -37,6 +37,16 @@ The collection covers three core API services:
 * 🛒 **Order Service**
 
 In addition, the project contains dedicated **End-to-End workflows** that combine multiple services and validate complete business scenarios.
+
+---
+
+## 🎥 Demo
+
+A short preview of the project. <br>
+
+<a href="https://dorusqa.github.io/assets/postman-demo.mp4">
+  ▶️ Watch Demo
+</a>
 
 ---
 
@@ -64,7 +74,7 @@ In addition, the project contains dedicated **End-to-End workflows** that combin
 
 ---
 
-## 📦 Collection Structure
+<!--## 📦 Collection Structure
 
 The Postman collection is organized into service-level test suites and dedicated end-to-end workflows.
 
@@ -181,7 +191,7 @@ Each service is further divided by HTTP operation, while E2E scenarios contain m
 </details>
 
 ---
-
+--> 
 
 ## 📊 Test Coverage
 
