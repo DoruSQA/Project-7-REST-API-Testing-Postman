@@ -16,9 +16,9 @@ A comprehensive **REST API testing project built with Postman** for an e-commerc
 ## Table of Contents
 
 - [Overview](#-overview)
+- [Demo](#-demo)
 - [Features](#-features)
 - [Tech Stack](#-tech-stack)
-- [Collection Structure](#-collection-structure)
 - [Test Coverage](#-test-coverage)
 - [How to Run](#how-to-run-section)
 - [Conclusion](#-conclusion)
