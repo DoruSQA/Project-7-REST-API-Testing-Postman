@@ -29,9 +29,8 @@ A comprehensive **REST API testing project built with Postman** for an e-commerc
 
 ## 📖 Overview
 
-**ShiftLeft-REST-API** is a Postman-based API automation project focused on testing an e-commerce REST API.
-
-The collection covers three core API services:
+A comprehensive REST API testing project built with **Postman**, covering functional, negative, integration, and end-to-end scenarios.
+The collection automates the following REST API services:
 
 * 👤 **User Service**
 * 🏷️ **Product Service**
