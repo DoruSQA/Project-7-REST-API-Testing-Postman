@@ -8,6 +8,8 @@
 ![Requests](https://img.shields.io/badge/API%20Requests-60-purple)
 ![E2E](https://img.shields.io/badge/E2E%20Workflows-4-red)
 
+> **Note:** This project is part of my personal QA Automation portfolio.
+
 A comprehensive **REST API testing project built with Postman** for an e-commerce application, covering functional, negative, integration, and end-to-end scenarios.
 > **Note:** This project is part of my personal QA Automation portfolio.
 
@@ -37,6 +39,8 @@ The collection covers three core API services:
 * 🛒 **Order Service**
 
 In addition, the project contains dedicated **End-to-End workflows** that combine multiple services and validate complete business scenarios.
+
+Application under test: [TotalShiftLeft Demo](https://demo.totalshiftleft.ai/ui) 
 
 ---
 
