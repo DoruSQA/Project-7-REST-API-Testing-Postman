@@ -34,7 +34,7 @@ The collection automates the following REST API services:
 * 🏷️ **Product Service**
 * 🛒 **Order Service**
 
-In addition, the project contains dedicated **End-to-End workflows** that combine multiple services and validate complete business scenarios.
+In addition, the project contains dedicated **End-to-End workflows** that combine multiple services and validate complete business scenarios. 
 
 Application under test: [TotalShiftLeft Demo](https://demo.totalshiftleft.ai/ui) 
 
