@@ -8,8 +8,6 @@
 ![Requests](https://img.shields.io/badge/API%20Requests-60-purple)
 ![E2E](https://img.shields.io/badge/E2E%20Workflows-4-red)
 
-
-A comprehensive **REST API testing project built with Postman** for an e-commerce application, covering functional, negative, integration, and end-to-end scenarios.
 > **Note:** This project is part of my personal QA Automation portfolio.
 
 ---
