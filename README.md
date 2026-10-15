@@ -8,7 +8,6 @@
 ![Requests](https://img.shields.io/badge/API%20Requests-60-purple)
 ![E2E](https://img.shields.io/badge/E2E%20Workflows-4-red)
 
-> **Note:** This project is part of my personal QA Automation portfolio.
 
 A comprehensive **REST API testing project built with Postman** for an e-commerce application, covering functional, negative, integration, and end-to-end scenarios.
 > **Note:** This project is part of my personal QA Automation portfolio.
@@ -231,7 +230,7 @@ The test suite covers both **CRUD operations** and a broad range of functional v
 ## 🏁 Conclusion
 
 The main focus of this project was to demonstrate my practical approach to REST API automation with Postman, 
-combining maintainable API tests, backend validation, and end-to-end application workflows as part of my QA Automation portfolio.
+combining maintainable API tests, backend validation, and end-to-end application workflows.
 
 **Author:** [DoruSQA](https://github.com/DoruSQA) | [LinkedIn](https://www.linkedin.com/in/sava-doru/)
 <p align="right"><a href="#top">Back to Top</a></p>
