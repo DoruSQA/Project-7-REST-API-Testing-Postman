@@ -132,11 +132,11 @@ node scripts/run-tests.js "TC-1: Get all users"
 Test execution reports are generated using **Newman HTML Extra Reporter** and saved in the reports/` directory.
 
 <details>
-<summary>📊 <strong>Report Preview</strong></summary>
+<summary>📊 <strong>Console output</strong></summary>
 
 <br>
 
-![Cucumber Report](docs/report-preview.jpg)
+![Cucumber Report](docs/console-output-preview.jpg)
 
 </details>
 
