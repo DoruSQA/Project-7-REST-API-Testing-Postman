@@ -19,18 +19,18 @@
 ## Table of Contents 
 
 - [Overview](#-overview)
-- [Features](#-features)
 - [Tech Stack](#-tech-stack)
+- [Features](#-features)
+- [Prerequisites](#prerequisites)
 - [Test Execution](#test-execution)
 - [Reports and Output](#reports-and-execution-output)
 - [Conclusion](#-conclusion)
-
 
 ---
 
 ## 📖 Overview
 
-A comprehensive REST API testing project built with **Postman, JavaScript, Node.js, and Newman** covering functional, negative, integration, and end-to-end scenarios.
+A comprehensive REST API testing project built with **Postman, JavaScript, Node.js, npm and Newman** covering functional, negative, integration, and end-to-end scenarios.
 The collection automates the following areas:
 
 - **User Service**
@@ -38,11 +38,23 @@ The collection automates the following areas:
 - **Order Service**
 - **End-to-End workflow**
 
-The test execution is automated using Newman, with a custom Node.js script for organizing and executing test suites.
-
 Application under test: [TotalShiftLeft Demo](https://demo.totalshiftleft.ai/ui) 
 
 A short <a href="https://dorusqa.github.io/assets/postman-demo.mp4">▶️demo</a> of the project.
+
+---
+
+## 🛠️ Tech Stack
+
+| Tool / Technology | Purpose |
+|-------------------|---------|
+| Node.js v20+ | Test execution environment and automation scripting |
+| npm | Dependency management |
+| Postman v10+ | API testing and collection execution |
+| Newman v6.2.3 | Command-line execution of Postman collections |
+| Newman HTML Extra Reporter| HTML test report generation |
+| JavaScript ES2022+ | Test assertions and request scripting |
+| GitHub Actions | Continuous Integration (CI) |
 
 ---
 
@@ -59,26 +71,22 @@ A short <a href="https://dorusqa.github.io/assets/postman-demo.mp4">▶️demo</
 
 ---
 
-## 🧰 Tech Stack
+## Prerequisites
 
-| Tool / Technology | Purpose |
-|-------------------|---------|
-| **Node.js v20+** | Test execution environment and automation scripting |
-| **npm** | Dependency management |
-| **Postman v10+** | API testing and collection execution |
-| **Newman v6.2.3** | Command-line execution of Postman collections |
-| **Newman HTML Extra Reporter**| HTML test report generation |
-| **JavaScript ES2022+** | Test assertions and request scripting |
-| **REST API** | System under test |
-| **JSON** | Request and response payloads |
-| **JSON Schema** | Response structure and data validation |
+Before running the tests, make sure the following tools are installed and configured:
 
+- Node.js v20+ – JavaScript runtime environment.
+- npm v10+ – Package manager (included with Node.js).
+- Postman – For viewing and manually executing the API collection.
 
+**Note:** Newman and Newman HTML Extra Reporter are installed automatically through npm using the project's package.json.
+**Note:** For manual execution the collection and QA environment must be imported into Postman.
+**Note:** For automation execution watch the details below.
 ---
 
 ## Test Execution
 
-The project includes a **custom Node.js execution script** that allows test suites to be executed independently or as part of an automated workflow.
+The test execution is **automated using Newman,** with a **custom Node.js script** that allows test suites to be executed independently or as part of an automated workflow.
 
 ### Run All Tests
 
