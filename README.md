@@ -7,7 +7,7 @@
 ![Test Cases](https://img.shields.io/badge/Test%20Cases-48-green)
 ![Requests](https://img.shields.io/badge/API%20Requests-60-purple)
 ![E2E](https://img.shields.io/badge/E2E%20Workflows-4-red)
-![Newman](https://img.shields.io/badge/Newman-v6%2B-brightgreen)
+![Newman](https://img.shields.io/badge/Newman-v6.2.3-brightgreen)
 ![Node.js](https://img.shields.io/badge/Node.js-v20%2B-green)
 ![npm](https://img.shields.io/badge/npm-v10%2B-red)
 
@@ -42,10 +42,7 @@ The test execution is automated using Newman, with a custom Node.js script for o
 
 Application under test: [TotalShiftLeft Demo](https://demo.totalshiftleft.ai/ui) 
 
----
-
-## 🎥 Demo
-
+### 🎥 Demo
 A short preview of the project. <br>
 
 <a href="https://dorusqa.github.io/assets/postman-demo.mp4">
@@ -89,7 +86,7 @@ A short preview of the project. <br>
 
 The project includes a **custom Node.js execution script** that allows test suites to be executed independently or as part of an automated workflow.
 
-### Run All Tests (Default - Smoke Suite)
+### Run All Tests
 
 ```bash
 # All Tests (48 tests)
@@ -119,14 +116,14 @@ node scripts/run-tests.js "TC-1: Get all users"
 
 ### Reports
 
-Test execution reports are generated using **Newman HTML Extra Reporter** and saved in the reports/` directory.
+Test execution reports are generated using **Newman HTML Extra Reporter** and saved in the `reports/` directory.
 
 <details>
 <summary>📊 <strong>Report preview</strong></summary>
 
 <br>
 
-![Cucumber Report](docs/report-preview.jpg)
+![Newman HTML Report](docs/report-preview.jpg)
 
 </details>
 
