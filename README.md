@@ -154,8 +154,8 @@ The project implements a custom logging mechanism using JavaScript in Postman's 
 
 ## 🎯 Conclusion 
 
-The main focus of this project was to demonstrate my practical approach to REST API test automation using **Postman and JavaScript,** combined with **Node.js and Newman** for automated test execution, dependency management, reporting, and CI integration.
-
+The main focus of this project was to demonstrate my practical approach to REST API test automation using **Postman and JavaScript**, with **Newman for CLI execution**.
+The project brings together maintainable API tests, backend validation, and end-to-end application workflows.
 
 **Author:** [DoruSQA](https://github.com/DoruSQA) | [LinkedIn](https://www.linkedin.com/in/sava-doru/)
 <p align="right"><a href="#top">Back to Top</a></p>
