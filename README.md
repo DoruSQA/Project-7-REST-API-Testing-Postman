@@ -97,7 +97,7 @@ For manual test execution:
 
 ### Automated Execution (Newman)
 
-Automated test execution is handled by Newman through a custom Node.js script, allowing test suites to be executed independently or as part of an automated workflow.
+Automated test execution is handled **by Newman through a custom Node.js script,** allowing test suites to be executed independently or as part of an automated workflow.
 
 **Run All Tests**
 
@@ -106,7 +106,7 @@ Automated test execution is handled by Newman through a custom Node.js script, a
 node scripts/run-tests.js "tests"
 ```
 
-**Run Specific Service Tests**
+**Run Specific REST Service**
 
 ```bash
 # Product Service (16 tests)
