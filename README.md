@@ -1,233 +1,280 @@
 <a id="top"></a>
-# 🛒 Project 7 — E-commerce REST API Testing with Postman
 
-![JavaScript](https://img.shields.io/badge/JavaScript-ES2022%2B-yellow)
-![Postman](https://img.shields.io/badge/Postman-v10%2B-orange)
-![REST API](https://img.shields.io/badge/API-REST-blue)
-![Test Cases](https://img.shields.io/badge/Test%20Cases-48-green)
-![Requests](https://img.shields.io/badge/API%20Requests-60-purple)
-![E2E](https://img.shields.io/badge/E2E%20Workflows-4-red)
+🛒 Project 7 — E-commerce REST API Testing & Automation
 
-> **Note:** This project is part of my personal QA Automation portfolio.
+!JavaScript !Postman !Newman !Node.js !REST API !Test Cases !Requests !E2E !GitHub Actions
 
----
+Note: This project is part of my personal QA Automation portfolio.
+📑 Table of Contents
+Overview
+Demo
+Features
+Tech Stack
+Collection Structure
+Test Coverage
+Test Execution
+GitHub Actions - CI
+Test Reports
+Conclusion
+📖 Overview
 
-## Table of Contents 
+A comprehensive REST API testing and automation project built with Postman, JavaScript, Node.js, and Newman, covering functional, negative, boundary, integration, and end-to-end testing scenarios.
 
-- [Overview](#-overview)
-- [Demo](#-demo)
-- [Features](#-features)
-- [Tech Stack](#-tech-stack)
-- [Test Coverage](#-test-coverage)
-- [How to Run](#how-to-run-section)
-- [Conclusion](#-conclusion)
+The project automates the following REST API services:
 
+👤 User Service
+🏷️ Product Service
+🛒 Order Service
 
----
+In addition, the project contains dedicated End-to-End workflows that combine multiple services and validate complete business scenarios.
 
-## 📖 Overview
+The test execution is automated using Newman, with a custom Node.js script for organizing and executing test suites. The project also integrates GitHub Actions to support manual test execution and automated testing on Pull Requests.
 
-A comprehensive REST API testing project built with **Postman**, covering functional, negative, integration, and end-to-end scenarios.
-The collection automates the following REST API services:
+Application Under Test: TotalShiftLeft Demo
 
-* 👤 **User Service**
-* 🏷️ **Product Service**
-* 🛒 **Order Service**
+🎥 Demo
 
-In addition, the project contains dedicated **End-to-End workflows** that combine multiple services and validate complete business scenarios. 
-
-Application under test: [TotalShiftLeft Demo](https://demo.totalshiftleft.ai/ui) 
-
----
-
-## 🎥 Demo
-
-A short preview of the project. <br>
+A short preview of the project.
 
 <a href="https://dorusqa.github.io/assets/postman-demo.mp4">
-  ▶️ Watch Demo
+▶️ Watch Demo
 </a>
 
----
-
-## ✨ Features
-
-* 🛠️ **Comprehensive API Validation** — Positive, negative, boundary, business-rule, response and JSON Schema validation.
-* 🔢 **Dynamic Test Data Generation** — Unique test data generated at runtime using JavaScript and timestamps.
-* 🔗 **Request Chaining & Variables** — Postman variables used to store and reuse dynamic IDs and data across requests and workflows.
-* 📜 **Pre-request & Post-response Scripts** — JavaScript scripts used for test data generation, request setup, response validation and variable management.
-* 🔄 **End-to-End Workflows** — Multi-step business scenarios combining User, Product and Order services.
-* 🌐 **Environment-Based Configuration** — API configuration managed through Postman environment and collection variables.
-
----
-
-## 🧰 Tech Stack
-
-| Tool / Technology | Purpose |
-|-------------------|---------|
-| 🧪 **Postman v10+** | API testing and collection execution |
-| 📜 **JavaScript ES2022+** | Test assertions and request scripting |
-| 🔌 **REST API** | System under test |
-| 📦 **JSON** | Request and response payloads |
-| 📐 **JSON Schema** | Response structure and data validation |
-
-
----
-
-<!--## 📦 Collection Structure
+✨ Features
+🛠️ Comprehensive API Validation — Positive, negative, boundary, business-rule, response, and JSON Schema validation.
+🔢 Dynamic Test Data Generation — Unique test data generated at runtime using JavaScript and timestamps.
+🔗 Request Chaining & Variables — Postman variables used to store and reuse dynamic IDs and data across requests and workflows.
+📜 Pre-request & Post-response Scripts — JavaScript scripts used for test data generation, request setup, response validation, and variable management.
+🔄 End-to-End Workflows — Multi-step business scenarios combining User, Product, and Order services.
+🌐 Environment-Based Configuration — API configuration managed through Postman environment and collection variables.
+⚙️ Automated Test Execution — Newman used to execute Postman collections from the command line.
+📦 Node.js Test Runner — A custom JavaScript script (run-tests.js) used to organize and execute test suites.
+📊 HTML Test Reports — Automated test reports generated using Newman HTML Extra Reporter.
+🚀 GitHub Actions Integration — CI workflows supporting manual test execution and automated Pull Request validation.
+🧰 Tech Stack
+Tool / Technology	Purpose
+🧪 Postman v10+	API testing and collection development
+📜 JavaScript ES2022+	Test assertions and request scripting
+🟢 Node.js v20	Test execution environment and automation scripting
+📦 npm	Dependency management
+⚡ Newman v6.2.3	Command-line execution of Postman collections
+📊 Newman HTML Extra Reporter	HTML test report generation
+🔌 REST API	System under test
+📦 JSON	Request and response payloads
+📐 JSON Schema	Response structure and data validation
+🐙 Git & GitHub	Version control and repository management
+🚀 GitHub Actions	Continuous Integration (CI) and automated test execution
+📂 Collection Structure
 
 The Postman collection is organized into service-level test suites and dedicated end-to-end workflows.
 
-Each service is further divided by HTTP operation, while E2E scenarios contain multiple sequential steps that validate complete business workflows.
+Each service contains test scenarios covering different HTTP operations, while E2E workflows contain multiple sequential steps that validate complete business processes.
 
-<details>
-<summary>📂 Expand full collection structure</summary>
-
-```text
-🏗️ ShiftLeft-REST-API
+text
+E-commerce REST API Testing
 │
-└── tests
-    │
-    ├── 👤 User Service
-    │   │
-    │   ├── UserGetTests
-    │   │   ├── Test case 1: Get all users
-    │   │   ├── Test case 2: Get user with valid ID
-    │   │   ├── Test case 3: Get user with non existing ID
-    │   │   ├── Test case 4: Get user with invalid ID format
-    │   │   ├── Test case 5: Search user by role
-    │   │   └── Test case 6: Search users using multiple filter criteria
-    │   │
-    │   ├── UserPostTests
-    │   │   ├── Test case 7: Create user with valid details
-    │   │   ├── Test case 8: Create user with non existing role
-    │   │   ├── Test case 9: Create user with invalid email format
-    │   │   └── Test case 10: Create user with empty name
-    │   │
-    │   ├── UserUpdateTests
-    │   │   ├── Test case 11: Update user with valid details
-    │   │   ├── Test case 12: Update user with empty email
-    │   │   └── Test case 13: Update user with name exceeding max length
-    │   │
-    │   └── UserDeleteTests
-    │       ├── Test case 14: Delete user with valid ID
-    │       ├── Test case 15: Delete user with non existing ID
-    │       └── Test case 16: Delete user with invalid ID format
-    │
-    ├── 🏷️ Product Service
-    │   │
-    │   ├── ProductGetTests
-    │   │   ├── Test case 17: Get all products
-    │   │   ├── Test case 18: Get product with valid ID
-    │   │   ├── Test case 19: Get product with non existing ID
-    │   │   └── Test case 20: Sort products by price in descending order
-    │   │
-    │   ├── ProductPostTests
-    │   │   ├── Test case 21: Create product with valid details
-    │   │   ├── Test case 22: Create product with negative price
-    │   │   ├── Test case 23: Create product with empty product name
-    │   │   └── Test case 24: Create product with negative stock
-    │   │
-    │   ├── ProductUpdateTests
-    │   │   ├── Test case 25: Update product with valid details
-    │   │   ├── Test case 26: Update product with negative price
-    │   │   ├── Test case 27: Update product with empty name
-    │   │   └── Test case 28: Update product with negative stock
-    │   │
-    │   └── ProductDeleteTests
-    │       ├── Test case 29: Delete product with valid ID
-    │       ├── Test case 30: Delete product with non existing ID
-    │       └── Test case 31: Delete user with invalid ID format
-    │
-    ├── 🛒 Order Service
-    │   │
-    │   ├── OrderGetTests
-    │   │   ├── Test case 32: Get all orders
-    │   │   ├── Test case 33: Get order with valid ID
-    │   │   ├── Test case 34: Get order with non existing ID
-    │   │   └── Test case 35: Get order with invalid ID format
-    │   │
-    │   ├── OrderPostTests
-    │   │   ├── Test case 36: Create order with valid details
-    │   │   ├── Test case 37: Create order with zero quantity
-    │   │   └── Test case 38: Create order with non existing status
-    │   │
-    │   ├── OrderUpdateTests
-    │   │   ├── Test case 39: Update order with valid details
-    │   │   ├── Test case 40: Update order with non existing status
-    │   │   └── Test case 41: Update order with zero quantity
-    │   │
-    │   └── OrderDeleteTests
-    │       ├── Test case 42: Delete order with valid ID
-    │       ├── Test case 43: Delete order with non existing ID
-    │       └── Test case 44: Delete order with invalid ID format
-    │
-    └── 🔄 E2E Workflow
-        │
-        ├── Test case 45: Complete Order Creation Flow
-        │   ├── Step 1: Create user with valid details
-        │   ├── Step 2: Create product with valid details
-        │   ├── Step 3: Create order linking existing user and product
-        │   └── Step 4: Verify order creation
-        │
-        ├── Test case 46: Update User Name Flow
-        │   ├── Step 1: Create user with valid details
-        │   ├── Step 2: Update user name with valid data
-        │   └── Step 3: Verify user update details
-        │
-        ├── Test case 47: Place Complete Order Before User Deletion Flow
-        │   ├── Step 1: Create user with valid details
-        │   ├── Step 2: Create product with valid details
-        │   ├── Step 3: Create order linking existing user and product
-        │   ├── Step 4: Delete user with placed order
-        │   └── Step 5: Verify order after user deletion
-        │
-        └── Test case 48: Create Order for a Product that is out of Stock
-            ├── Step 1: Create user with valid details
-            ├── Step 2: Create product with stock zero
-            └── Step 3: Create order for out-of-stock product
-```
+├── 👤 User Service
+│   ├── UserGetTests
+│   ├── UserPostTests
+│   ├── UserUpdateTests
+│   └── UserDeleteTests
+│
+├── 🏷️ Product Service
+│   ├── ProductGetTests
+│   ├── ProductPostTests
+│   ├── ProductUpdateTests
+│   └── ProductDeleteTests
+│
+├── 🛒 Order Service
+│   ├── OrderGetTests
+│   ├── OrderPostTests
+│   ├── OrderUpdateTests
+│   └── OrderDeleteTests
+│
+└── 🔄 E2E Workflow
+    ├── Complete Order Creation Flow
+    ├── Update User Name Flow
+    ├── Place Complete Order Before User Deletion Flow
+    └── Create Order for a Product that is Out of Stock
 
-</details>
+📊 Test Coverage
 
----
---> 
+The test suite covers both CRUD operations and a broad range of functional validation scenarios, including positive, negative, edge/boundary, response, and JSON Schema validation.
 
-## 📊 Test Coverage
+Area	Test Cases	API Requests	Testing Coverage
+👤 User Service	16	16	CRUD · Positive · Negative · Edge/Boundary · Schema Validation
+🏷️ Product Service	15	15	CRUD · Positive · Negative · Edge/Boundary · Schema Validation
+🛒 Order Service	13	13	CRUD · Positive · Negative · Edge/Boundary · Schema Validation
+🔄 E2E Workflows	4	16	End-to-End · Cross-service · Business Rules · Response Validation
+Total	48	60	Functional · CRUD · Positive · Negative · Edge/Boundary · E2E · Schema Validation
+▶️ Test Execution
 
-The test suite covers both **CRUD operations** and a broad range of functional validation scenarios, including **positive, negative, edge/boundary, response, and JSON Schema validation**.
+The project supports two execution methods:
 
-| Area                    | Test Cases | API Requests | Testing Coverage |
-| ----------------------- | ---------: | -----------: | ------------------------------------------------------------------------------ |
-| 👤 **User Service**     | 16 | 16 | CRUD · Positive · Negative · Edge/Boundary · Response & Schema Validation |
-| 🏷️ **Product Service**  | 15 | 15 | CRUD · Positive · Negative · Edge/Boundary · Response & Schema Validation |
-| 🛒 **Order Service**    | 13 | 13 | CRUD · Positive · Negative · Edge/Boundary · Response & Schema Validation |
-| 🔄 **E2E Workflows**    | 4  | 16 | End-to-End · Cross-service · Business Rules · Response Validation |
-| **Total**               | **48** | **60** | **Functional · CRUD · Positive · Negative · Edge/Boundary · E2E · Schema Validation** |
+Local execution using Node.js and Newman.
+Automated execution using GitHub Actions.
+Prerequisites
 
----
+Make sure the following tools are installed:
+
+Node.js (v20 recommended)
+npm (included with Node.js)
+Postman (for collection development and manual execution)
+Git
+1. Clone the Repository
+bash
+git clone https://github.com/DoruSQA/Project-7-REST-API-Testing-Postman.git
 
 
-<a name="how-to-run-section"></a>
-## ▶️ How to Run
+Navigate to the project directory:
 
-1. **Import Files**
-   - Collection: `ShiftLeft-REST-API.postman_collection`
-   - Environment: `QA env.postman_environment`
+bash
+cd Project-7-REST-API-Testing-Postman
 
-2. **Set Up**
-   - Select `QA` environment in Postman.
+2. Install Dependencies
 
-3. **Execute**
-   - Run requests or folders individually or via **Collection Runner**
+Install the required Node.js dependencies:
 
----
+bash
+npm install
 
 
-## 🏁 Conclusion
+This installs Newman and Newman HTML Extra Reporter based on the project's package.json.
 
-The main focus of this project was to demonstrate my practical approach to REST API automation with Postman, 
-combining maintainable API tests, backend validation, and end-to-end application workflows.
+3. Execute Tests
 
-**Author:** [DoruSQA](https://github.com/DoruSQA) | [LinkedIn](https://www.linkedin.com/in/sava-doru/)
+Run the test execution script:
+
+bash
+node scripts/run-tests.js "Folder Name"
+
+
+The script accepts a folder name as an argument and executes the corresponding test suite.
+
+Available test modules:
+
+bash
+node scripts/run-tests.js "User Service"
+
+node scripts/run-tests.js "Product Service"
+
+node scripts/run-tests.js "Order Service"
+
+node scripts/run-tests.js "E2E Workflow"
+
+
+Note: Use the exact folder names expected by the test runner. The folder argument must match the actual project structure.
+
+🚀 GitHub Actions - CI
+
+The project integrates GitHub Actions to automate API test execution and provide continuous validation.
+
+Two independent workflows are configured:
+
+1. Manual Test Execution — workflow_dispatch
+
+Workflow: API Module Tests
+
+Allows selective execution of individual API test modules directly from GitHub Actions.
+
+Available modules:
+
+User Service
+Product Service
+Order Service
+E2E Workflow
+
+Execution steps:
+
+Navigate to the repository's Actions tab.
+Select the API Module Tests workflow.
+Click Run workflow.
+Select the desired test module from the dropdown.
+Start the workflow.
+
+Only the selected test module is executed.
+
+2. Automated Pull Request Testing — pull_request
+
+Workflow: API Tests - Pull Request
+
+Automatically executes all API test modules when a Pull Request targeting the main branch is:
+
+Opened.
+Updated with new commits.
+Reopened.
+
+Execution steps:
+
+Create a Pull Request targeting the main branch.
+GitHub Actions automatically starts the CI workflow.
+All four test suites are executed sequentially.
+The workflow reports the execution status.
+Newman HTML reports are uploaded as GitHub Actions artifacts.
+CI Workflow Overview
+text
+                 GitHub Actions
+                       │
+          ┌────────────┴────────────┐
+          │                         │
+    Manual Execution          Pull Request
+   workflow_dispatch           pull_request
+          │                         │
+   Select Test Module         Trigger CI Workflow
+          │                         │
+          │                  Execute All Suites
+          │                         │
+          │              ┌──────────┼──────────┐
+          │              │          │          │
+          │            User      Product     Order
+          │           Service    Service    Service
+          │              │          │          │
+          │              └──────────┼──────────┘
+          │                         │
+          │                    E2E Workflow
+          │                         │
+          └────────────┬────────────┘
+                       │
+                Newman Execution
+                       │
+                HTML Test Reports
+                       │
+                GitHub Artifacts
+
+📊 Test Reports
+
+The project uses Newman HTML Extra Reporter to generate detailed HTML reports after test execution.
+
+Reports provide information about:
+
+Total requests executed.
+Passed and failed assertions.
+Test execution results.
+Request and response details.
+Execution statistics.
+Accessing Reports
+
+Local Execution
+
+Generated HTML reports can be accessed from the configured reports directory.
+
+GitHub Actions
+
+After a workflow finishes:
+
+Open the corresponding workflow run.
+Navigate to the Artifacts section.
+Download the generated API test report.
+Extract and open the HTML report in a browser.
+
+Reports are uploaded even when test execution fails, allowing failed test runs to be investigated.
+
+🏁 Conclusion
+
+The main focus of this project was to demonstrate my practical approach to REST API testing and automation, combining maintainable Postman test collections, JavaScript scripting, backend validation, and end-to-end application workflows.
+
+By integrating Node.js, Newman, and GitHub Actions, the project extends beyond manual API testing and demonstrates automated test execution, selective test suite execution, CI integration, and HTML reporting.
+
+Author: DoruSQA | LinkedIn
+
 <p align="right"><a href="#top">Back to Top</a></p>

@@ -1,0 +1,49 @@
+
+name: API Tests - Pull Request
+
+on:
+  pull_request:
+    branches:
+      - main
+    types:
+      - opened
+      - synchronize
+      - reopened
+
+jobs:
+  api-tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run User Service Tests
+        run: node scripts/run-tests.js "User Service"
+
+      - name: Run Product Service Tests
+        run: node scripts/run-tests.js "Product Service"
+
+      - name: Run Order Service Tests
+        run: node scripts/run-tests.js "Order Service"
+
+      - name: Run E2E Workflow Tests
+        run: node scripts/run-tests.js "E2E Workflow"
+
+      - name: Upload Newman HTML Reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: api-test-reports-pr
+          path: reports/
+          if-no-files-found: warn
+          retention-days: 30

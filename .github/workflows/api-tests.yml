@@ -1,0 +1,44 @@
+
+name: API Module Tests
+
+on:
+  workflow_dispatch:
+    inputs:
+      testSuite:
+        description: 'Select the API test module to execute'
+        required: true
+        type: choice
+        options:
+          - User Service
+          - Product Service
+          - Order Service
+          - E2E Workflow
+
+jobs:
+  api-tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run ${{ inputs.testSuite }} Tests
+        run: node scripts/run-tests.js "${{ inputs.testSuite }}"
+
+      - name: Upload Newman HTML Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: api-test-report-${{ inputs.testSuite }}
+          path: reports/
+          if-no-files-found: warn
+          retention-days: 30

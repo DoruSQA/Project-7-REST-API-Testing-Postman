@@ -1,0 +1,25 @@
+{
+  "name": "postman",
+  "version": "1.0.0",
+  "description": "<a id=\"top\"></a>\r # 🛒 Project 7 — E-commerce REST API Testing with Postman",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DoruSQA/Project-7-REST-API-Testing-Postman.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/DoruSQA/Project-7-REST-API-Testing-Postman/issues"
+  },
+  "homepage": "https://github.com/DoruSQA/Project-7-REST-API-Testing-Postman#readme",
+  "devDependencies": {
+    "newman": "^6.2.3",
+    "newman-reporter-htmlextra": "^1.23.1"
+  }
+}

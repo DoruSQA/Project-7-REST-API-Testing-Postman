@@ -1,7 +1,7 @@
 {
   "info": {
     "_postman_id": "93eab4b5-5935-428d-aaea-2b7805be1338",
-    "name": "🏗️ ShiftLeft-REST-API",
+    "name": "ShiftLeft-REST-API",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "_exporter_id": "52498734"
   },
@@ -10,7 +10,7 @@
       "name": "tests",
       "item": [
         {
-          "name": "👤User Service",
+          "name": "User Service",
           "item": [
             {
               "name": "UserGetTests",
@@ -1268,7 +1268,7 @@
           ]
         },
         {
-          "name": "🏷️Product Service",
+          "name": "Product Service",
           "item": [
             {
               "name": "ProductGetTests",
@@ -2532,7 +2532,7 @@
           ]
         },
         {
-          "name": "🛒Order Service",
+          "name": "Order Service",
           "item": [
             {
               "name": "OrderGetTests",
@@ -3591,7 +3591,7 @@
           ]
         },
         {
-          "name": "🔄E2E Workflow",
+          "name": "E2E Workflow",
           "item": [
             {
               "name": "TC-45: Complete Order Creation Flow",
