@@ -41,17 +41,13 @@ The test execution is automated using Newman, with a custom Node.js script for o
 
 Application under test: [TotalShiftLeft Demo](https://demo.totalshiftleft.ai/ui) 
 
-🎥 A short **preview** of the project. <br>
-
-<a href="https://dorusqa.github.io/assets/postman-demo.mp4">
-  ▶️ Watch Demo
-</a>
+🎥 A short <a href="https://dorusqa.github.io/assets/postman-demo.mp4">▶️demo</a> of the project.
 
 ---
 
 ## ✨ Features
 
-- **Comprehensive API Validation** — Positive, negative, boundary, business-rule, response and JSON Schema validation.
+- **Comprehensive API Validation:** Positive, negative, boundary, business-rule, response and JSON Schema validation.
 - **Dynamic Test Data Generation** — Unique test data generated at runtime using JavaScript and timestamps.
 - **Request Chaining & Variables** — Postman variables used to store and reuse dynamic IDs and data across requests and workflows.
 - **Pre-request & Post-response Scripts** — JavaScript scripts used for test data generation, request setup, response validation and variable management.
