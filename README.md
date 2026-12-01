@@ -73,42 +73,53 @@ A short <a href="https://dorusqa.github.io/assets/postman-demo.mp4">▶️demo</
 
 ## Prerequisites
 
-Before running the tests, make sure the following tools are installed and configured:
+Before running the tests, make sure the following tools are installed:
 
-- Node.js v20+ – JavaScript runtime environment.
-- npm v10+ – Package manager (included with Node.js).
-- Postman – For viewing and manually executing the API collection.
+- **Node.js v20+** – JavaScript runtime environment.
+- **npm v10+** – Package manager (included with Node.js).
+- **Postman** – For importing, viewing and manually executing the API collection.
 
-**Note:** Newman and Newman HTML Extra Reporter are installed automatically through npm using the project's package.json.
-**Note:** For manual execution the collection and QA environment must be imported into Postman.
-**Note:** For automation execution watch the details below.
+**Note:** Newman and Newman HTML Extra Reporter are installed automatically through npm using the project's `package.json`.
+
 ---
 
 ## Test Execution
 
-The test execution is **automated using Newman,** with a **custom Node.js script** that allows test suites to be executed independently or as part of an automated workflow.
+The project supports two execution approaches: **manual execution through Postman** and **automated execution through Newman CLI**.
 
-### Run All Tests
+### Manual Execution (Postman)
+
+For manual test execution:
+
+1. Import the Postman collection into Postman.
+2. Import the QA environment.
+3. Select the QA environment and execute the desired requests or collection.
+
+### Automated Execution (Newman)
+
+Automated test execution is handled by Newman through a custom Node.js script, allowing test suites to be executed independently or as part of an automated workflow.
+
+**Run All Tests**
 
 ```bash
 # All Tests (48 tests)
 node scripts/run-tests.js "tests"
 ```
 
-### Run Specific Service Tests
+**Run Specific Service Tests**
 
 ```bash
 # Product Service (16 tests)
 node scripts/run-tests.js "Product Service"
 
-# User Service (15 tests) 
+# User Service (15 tests)
 node scripts/run-tests.js "User Service"
 ```
 
-### Run Specific Test Case
+**Run Specific Test Case**
 
 ```bash
-# Test case ful name
+# Test case full name
 node scripts/run-tests.js "TC-1: Get all users"
 ```
 
