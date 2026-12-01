@@ -48,11 +48,11 @@ Application under test: [TotalShiftLeft Demo](https://demo.totalshiftleft.ai/ui)
 ## ✨ Features
 
 - **Comprehensive API Validation:** Positive, negative, boundary, business-rule, response and JSON Schema validation.
-- **Dynamic Test Data Generation** — Unique test data generated at runtime using JavaScript and timestamps.
-- **Request Chaining & Variables** — Postman variables used to store and reuse dynamic IDs and data across requests and workflows.
-- **Pre-request & Post-response Scripts** — JavaScript scripts used for test data generation, request setup, response validation and variable management.
-- **Environment-Based Configuration** — API configuration managed through Postman environment and collection variables.
-- **Test Reporting** — Automated test reports generated using Newman HTML Extra Reporter.
+- **Dynamic Test Data Generation:** Unique test data generated at runtime using JavaScript and timestamps.
+- **Request Chaining & Variables:** Postman variables used to store and reuse dynamic IDs and data across requests and workflows.
+- **Pre-request & Post-response Scripts:** JavaScript scripts used for test data generation, request setup, response validation and variable management.
+- **Environment-Based Configuration:** API configuration managed through Postman environment and collection variables.
+- **Test Reporting:** Automated test reports generated using Newman HTML Extra Reporter.
 - **Console Output:** Structured execution output directly in the console.
 - Test execution control through **Newman CLI.**
 - **GitHub Actions CI:** Two workflows for automated test execution (one manually triggered and one triggered on Pull Requests).
