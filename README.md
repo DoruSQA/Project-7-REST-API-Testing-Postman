@@ -7,6 +7,9 @@
 ![Test Cases](https://img.shields.io/badge/Test%20Cases-48-green)
 ![Requests](https://img.shields.io/badge/API%20Requests-60-purple)
 ![E2E](https://img.shields.io/badge/E2E%20Workflows-4-red)
+![Newman](https://img.shields.io/badge/Newman-v6%2B-brightgreen)
+![Node.js](https://img.shields.io/badge/Node.js-v20%2B-green)
+![npm](https://img.shields.io/badge/npm-v10%2B-red)
 
 > **Note:** This project is part of my personal QA Automation portfolio.
 
@@ -27,7 +30,7 @@
 
 ## 📖 Overview
 
-A comprehensive REST API testing project built with **Postman, JavaScript, Node.js, and Newman, ** covering functional, negative, integration, and end-to-end scenarios.
+A comprehensive REST API testing project built with **Postman, JavaScript, Node.js, and Newman** covering functional, negative, integration, and end-to-end scenarios.
 The collection automates the following REST API services:
 
 * 👤 **User Service**
