@@ -20,6 +20,6 @@
   "homepage": "https://github.com/DoruSQA/Project-7-REST-API-Testing-Postman#readme",
   "devDependencies": {
     "newman": "^6.2.3",
-    "newman-reporter-htmlextra": "^1.23.1"
+    "newman-reporter-htmlextra": "^1.23.1" 
   }
 }
