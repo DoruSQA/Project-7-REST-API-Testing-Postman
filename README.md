@@ -41,7 +41,7 @@ The test execution is automated using Newman, with a custom Node.js script for o
 
 Application under test: [TotalShiftLeft Demo](https://demo.totalshiftleft.ai/ui) 
 
-🎥 A short <a href="https://dorusqa.github.io/assets/postman-demo.mp4">▶️demo</a> of the project.
+A short <a href="https://dorusqa.github.io/assets/postman-demo.mp4">🎥 demo</a> of the project.
 
 ---
 
