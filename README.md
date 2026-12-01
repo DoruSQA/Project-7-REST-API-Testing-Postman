@@ -18,7 +18,8 @@
 - [Demo](#-demo)
 - [Features](#-features)
 - [Tech Stack](#-tech-stack)
-- [Test Execution](#-test-execution)
+- [Test Execution](#test-execution)
+- [Reports and Output](#reports-and-execution-output)
 - [Conclusion](#-conclusion)
 
 
@@ -83,30 +84,16 @@ A short preview of the project. <br>
 
 ## Test Execution
 
-### Manual Execution 
-The project supports both **manual test execution through Postman** and **automated test execution using Node.js and Newman.**
-
-1. **Import Files**
-   - Collection: `ShiftLeft-REST-API.postman_collection`
-   - Environment: `QA env.postman_environment`
-
-2. **Set Up**
-   - Select `QA` environment in Postman.
-
-3. **Execute**
-   - Run requests or folders individually or via **Collection Runner**
-
-### Automated Execution 
 The project includes a **custom Node.js execution script** that allows test suites to be executed independently or as part of an automated workflow.
 
-#### Run All Tests (Default - Smoke Suite)
+### Run All Tests (Default - Smoke Suite)
 
 ```bash
 # All Tests (48 tests)
 node scripts/run-tests.js "tests"
 ```
 
-#### Run Specific Service Tests
+### Run Specific Service Tests
 
 ```bash
 # Product Service (16 tests)
@@ -116,7 +103,7 @@ node scripts/run-tests.js "Product Service"
 node scripts/run-tests.js "User Service"
 ```
 
-#### Run Specific Test Case
+### Run Specific Test Case
 
 ```bash
 # Test case ful name
@@ -136,7 +123,7 @@ Test execution reports are generated using **Newman HTML Extra Reporter** and sa
 
 <br>
 
-![Cucumber Report](docs/console-output-preview.jpg)
+![Cucumber Report](docs/report-preview.jpg)
 
 </details>
 
@@ -149,7 +136,7 @@ The project implements a custom logging mechanism using JavaScript in Postman's 
 
 <br>
 
-![Console Output](docs/console-output.jpg)
+![Console Output](docs/console-output-preview.jpg)
 
 </details>
 
