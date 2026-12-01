@@ -10,6 +10,7 @@
 ![Newman](https://img.shields.io/badge/Newman-v6.2.3-brightgreen)
 ![Node.js](https://img.shields.io/badge/Node.js-v20%2B-green)
 ![npm](https://img.shields.io/badge/npm-v10%2B-red)
+[![GitHub Actions](https://github.com/DoruSQA/Project-7-REST-API-Testing-Postman/actions/workflows/api-tests.yml/badge.svg)](https://github.com/DoruSQA/Project-7-REST-API-Testing-Postman/actions/workflows/api-tests.yml)
 
 > **Note:** This project is part of my personal QA Automation portfolio.
 
