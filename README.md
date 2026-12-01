@@ -4,9 +4,6 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES2022%2B-yellow)
 ![Postman](https://img.shields.io/badge/Postman-v10%2B-orange)
 ![REST API](https://img.shields.io/badge/API-REST-blue)
-![Test Cases](https://img.shields.io/badge/Test%20Cases-48-green)
-![Requests](https://img.shields.io/badge/API%20Requests-60-purple)
-![E2E](https://img.shields.io/badge/E2E%20Workflows-4-red)
 ![Newman](https://img.shields.io/badge/Newman-v6.2.3-brightgreen)
 ![Node.js](https://img.shields.io/badge/Node.js-v20%2B-green)
 ![npm](https://img.shields.io/badge/npm-v10%2B-red)
@@ -62,7 +59,6 @@ A short <a href="https://dorusqa.github.io/assets/postman-demo.mp4">▶️demo</
 
 - **Comprehensive API Validation:** Positive, negative, boundary, business-rule, response and JSON Schema validation.
 - **Request Chaining & Variables:** Postman variables used to store and reuse dynamic IDs and data across requests and workflows.
-- **Pre-request & Post-response Scripts:** JavaScript scripts used for test data generation, request setup, response validation and variable management.
 - **Environment-Based Configuration:** API configuration managed through Postman environment and collection variables.
 - **Test Reporting:** Automated test reports generated using Newman HTML Extra Reporter.
 - **Console Output:** Structured execution output directly in the console.
