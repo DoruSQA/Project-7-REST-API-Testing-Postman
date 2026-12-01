@@ -10,7 +10,7 @@
     "type": "git",
     "url": "git+https://github.com/DoruSQA/Project-7-REST-API-Testing-Postman.git"
   },
-  "keywords": [],
+  "keywords": [], 
   "author": "",
   "license": "ISC",
   "type": "commonjs",
