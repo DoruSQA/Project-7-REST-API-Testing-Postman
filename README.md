@@ -59,7 +59,7 @@ A short <a href="https://dorusqa.github.io/assets/postman-demo.mp4">▶️demo</
 
 - **Comprehensive API Validation:** Positive, negative, boundary, business-rule, response and JSON Schema validation.
 - **Request Chaining & Variables:** Postman variables used to store and reuse dynamic IDs and data across requests and workflows.
-- **Environment-Based Configuration:** API configuration managed through Postman environment and collection variables.
+- **Environment Configuration:** API configuration managed through Postman environment and collection variables.
 - **Test Reporting:** Automated test reports generated using Newman HTML Extra Reporter.
 - **Console Output:** Structured execution output directly in the console.
 - Test execution control through **Newman CLI.**
