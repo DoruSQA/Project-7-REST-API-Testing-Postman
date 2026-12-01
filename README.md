@@ -30,18 +30,18 @@
 ## 📖 Overview
 
 A comprehensive REST API testing project built with **Postman, JavaScript, Node.js, and Newman** covering functional, negative, integration, and end-to-end scenarios.
-The collection automates the following REST API services:
+The collection automates the following areas:
 
-* 👤 **User Service**
-* 🏷️ **Product Service**
-* 🛒 **Order Service**
+- **User Service**
+- **Product Service**
+- **Order Service**
+- **End-to-End workflow**
 
-In addition, the project contains dedicated **End-to-End workflows** that combine multiple services and validate complete business scenarios. 
 The test execution is automated using Newman, with a custom Node.js script for organizing and executing test suites.
 
 Application under test: [TotalShiftLeft Demo](https://demo.totalshiftleft.ai/ui) 
 
-🎥 A short preview of the project. <br>
+🎥 A short **preview** of the project. <br>
 
 <a href="https://dorusqa.github.io/assets/postman-demo.mp4">
   ▶️ Watch Demo
@@ -67,15 +67,15 @@ Application under test: [TotalShiftLeft Demo](https://demo.totalshiftleft.ai/ui)
 
 | Tool / Technology | Purpose |
 |-------------------|---------|
-| 🟢 **Node.js v20+** | Test execution environment and automation scripting |
-| 📦 **npm** | Dependency management |
-| 🧪 **Postman v10+** | API testing and collection execution |
-| ⚡ **Newman v6.2.3** | Command-line execution of Postman collections |
-| 📊 **Newman HTML Extra Reporter**| HTML test report generation |
-| 📜 **JavaScript ES2022+** | Test assertions and request scripting |
-| 🔌 **REST API** | System under test |
-| 📦 **JSON** | Request and response payloads |
-| 📐 **JSON Schema** | Response structure and data validation |
+| **Node.js v20+** | Test execution environment and automation scripting |
+| **npm** | Dependency management |
+| **Postman v10+** | API testing and collection execution |
+| **Newman v6.2.3** | Command-line execution of Postman collections |
+| **Newman HTML Extra Reporter**| HTML test report generation |
+| **JavaScript ES2022+** | Test assertions and request scripting |
+| **REST API** | System under test |
+| **JSON** | Request and response payloads |
+| **JSON Schema** | Response structure and data validation |
 
 
 ---
