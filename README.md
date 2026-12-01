@@ -18,7 +18,6 @@
 ## Table of Contents 
 
 - [Overview](#-overview)
-- [Demo](#-demo)
 - [Features](#-features)
 - [Tech Stack](#-tech-stack)
 - [Test Execution](#test-execution)
@@ -42,8 +41,7 @@ The test execution is automated using Newman, with a custom Node.js script for o
 
 Application under test: [TotalShiftLeft Demo](https://demo.totalshiftleft.ai/ui) 
 
-### 🎥 Demo
-A short preview of the project. <br>
+🎥 A short preview of the project. <br>
 
 <a href="https://dorusqa.github.io/assets/postman-demo.mp4">
   ▶️ Watch Demo
